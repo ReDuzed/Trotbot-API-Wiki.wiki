@@ -11,7 +11,7 @@ The ``virtual`` variables for use of ``override`` are as follows:
 
 ## Events
 
-The API works through use of .NET events. There are five of these:
+The API works through use of .NET events. There are five of these contained in the class ``ChatRoom``:
 
 * PingEvent
 * UserJoinEvent
@@ -28,6 +28,6 @@ The ``PingEvent`` is raised when IRC pings the chat bot client, which happens in
 
 ## Sending chat and IRC messages
 
-When seeking to have the bot send an IRC chat message, the method for this is: ``SendMessage(string message)``.
+When seeking to have the bot send an IRC chat message, the method for this is: ``ChatRoom.SendMessage(string message)``.
 
-For sending messages straight through to the StreamWriter -- basically to send an IRC command -- the method for that is: ``SendMessageRaw(string message)``.
+For sending messages straight through to the StreamWriter -- basically to send an IRC command -- the method for that is: ``ChatRoom.SendMessageRaw(string message)``.
