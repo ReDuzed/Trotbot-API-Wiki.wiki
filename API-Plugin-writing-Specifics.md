@@ -1,3 +1,14 @@
+## Starting out
+
+ApiVersion needs to be set to 0.2. 
+
+The ``virtual`` variables for use of ``override`` are as follows:
+
+* public Version Version
+* public string Name
+* public void Initialize()
+* public void Dispose()
+
 ## Events
 
 The API works through use of .NET events. There are five of these:
