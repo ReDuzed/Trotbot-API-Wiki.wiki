@@ -1,3 +1,5 @@
+# Trotbot app and library
+
 ## Introduction
 
 Trotbot, or rather the console application and library "twitchbot," is a chat plugins-loader. For some time it coexisted as a GUI application that had a users list chat input but has recently been trimmed down to primarily its bot API purpose. Since Twitch chat's output is readable to IRC, this program connects and interfaces with IRC primarily through interpreting the data and sending chat messages--basically a simple bot.
