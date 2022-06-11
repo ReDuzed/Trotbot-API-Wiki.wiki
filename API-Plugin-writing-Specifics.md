@@ -1,10 +1,11 @@
 ## Starting out
 
-ApiVersion needs to be set to 0.2. 
+ApiVersion needs to be set to 0.3. 
 
 The ``virtual`` variables for use of ``override`` are as follows:
 
 * public Version Version
+* public char CommandChar
 * public string Name
 * public void Initialize()
 * public void Dispose()
@@ -18,7 +19,7 @@ The API works through use of .NET events. There are five of these contained in t
 * UserLeaveEvent
 * RawReceivedEvent
 * MessageReceivedEvent
-* UserCommandEvent
+* AllCommandEvent
 
 Notably, the ``RawReceivedEvent`` is the event used for writing custom IRC data handling not included in the other events.
 
