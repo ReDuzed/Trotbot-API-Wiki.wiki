@@ -7,3 +7,10 @@ If the desire is to write manual ``HelpMessage`` handling, the ``AutoHandle bool
 ## HelpMessage object
 
 This got a recent update for API 0.3 and future versions. Now with a general *--help* command in chat, a list of plugins, their commands, plus command help text can be accessed basically the same way. The ``HelpMessage`` object in ``Command`` creation provides function for custom per-command text.
+
+### Example 
+> input: --help
+> output: @[username] list of plugins: [plugin.name]
+
+> input: --help [plugin.name] 
+etc.
