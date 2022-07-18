@@ -4,4 +4,4 @@ To add other IRC functionality through a plugin, there is ``ChatRoom.Instance.Se
 An example of another IRC message is **LEAVE** to exit the current chat.
 
 ## Chat messages
-As stated above, using ``ChatRoom.Instance.SendMessage(string)`` sends something directly to the chat.
+Using ``ChatRoom.Instance.SendMessage(string)`` sends something directly to the chat.
