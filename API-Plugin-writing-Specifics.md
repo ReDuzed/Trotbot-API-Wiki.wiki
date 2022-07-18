@@ -32,3 +32,5 @@ The ``PingEvent`` is raised when IRC pings the chat bot client, which happens in
 When seeking to have the bot send an IRC chat message, the method for this is: ``ChatRoom.SendMessage(string message)``.
 
 For sending messages straight through to the StreamWriter -- basically to send an IRC command -- the method for that is: ``ChatRoom.SendMessageRaw(string message)``.
+
+For more details: [Sending Messages](https://github.com/ReDuzed/Trotbot-API-Wiki/wiki/Sending-Messages)
