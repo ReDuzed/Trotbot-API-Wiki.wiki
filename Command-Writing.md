@@ -8,10 +8,13 @@ If the desire is to write manual ``HelpMessage`` handling, the ``AutoHandle bool
 
 This got a recent update for API 0.3 and future versions. Now with a general *--help* command in chat, a list of plugins, their commands, plus command help text can be accessed basically the same way. The ``HelpMessage`` object in ``Command`` creation provides function for custom per-command text.
 
-### Example 
-> input: --help
- 
-> output: @[username] list of plugins: [plugin.name]
+### Example (in principle)
+This is a type of style the ``HelpMessage`` object outputs information when using queries in-chat (when bot is running with a set of plugins).
 
+> input: --help
+> 
+> output: @[username] list of plugins: [plugin.name]
+>
 > input: --help [plugin.name] 
-etc.
+>
+> etc.
