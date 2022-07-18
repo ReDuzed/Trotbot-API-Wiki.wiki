@@ -1,6 +1,6 @@
 ## Starting out
 
-ApiVersion needs to be set to 0.3. 
+``[ApiVersion(major, minor, build, revision)]`` on the class object needs to be set to 0.3. 
 
 The ``virtual`` variables for use of ``override`` are as follows:
 
