@@ -10,6 +10,7 @@ This got a recent update for API 0.3 and future versions. Now with a general *--
 
 ### Example 
 > input: --help
+ 
 > output: @[username] list of plugins: [plugin.name]
 
 > input: --help [plugin.name] 
